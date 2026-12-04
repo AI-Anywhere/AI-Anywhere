@@ -20,6 +20,48 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: '0.0.43',
+    date: '2026-12-04',
+    changes: {
+      th: [
+        'การค้นหาบนหน้าแรกค้นเจอสิ่งที่พูดกันในเซสชันเก่าด้วย ไม่ใช่แค่พรอมต์แรก บนทุกโฮสต์ที่เชื่อมต่ออยู่ และแสดงข้อความรอบจุดที่ตรงกัน',
+        'การลองเชื่อมต่อโฮสต์ SSH ใหม่จากรายการงานจะไม่ยกเลิกการเชื่อมต่ออัตโนมัติเมื่อเริ่มครั้งถัดไปอีก',
+      ],
+      'zh-Hans': [
+        '首页搜索也会查找历史会话里说过的话，不只是第一句提问；覆盖每台已连接的主机，并显示命中处前后的原文',
+        '在任务列表里重试连接 SSH 主机，不会再取消它下次启动时的自动重连',
+      ],
+      vi: [
+        'Tìm kiếm trên màn hình chính giờ tìm cả nội dung đã trao đổi trong các phiên cũ, không chỉ lời nhắc đầu tiên, trên mọi máy đang kết nối, và hiện đoạn văn quanh chỗ khớp',
+        'Thử kết nối lại một máy SSH từ danh sách tác vụ không còn tắt việc tự kết nối lại ở lần khởi động sau',
+      ],
+      nl: [
+        'Zoeken op het startscherm vindt ook wat er in eerdere sessies is gezegd, niet alleen de eerste prompt, op elke verbonden host, en toont de tekst rond de treffer',
+        'Een SSH-host opnieuw proberen vanuit de takenlijst zet automatisch verbinden bij de volgende start niet meer uit',
+      ],
+      pt: [
+        'A pesquisa na tela inicial também encontra o que foi dito em sessões antigas, não só o primeiro prompt, em todos os hosts conectados, e mostra o texto ao redor do resultado',
+        'Tentar reconectar um host SSH pela lista de tarefas não desativa mais a reconexão automática na próxima inicialização',
+      ],
+      en: [
+        'Search on the home screen also finds what was said in past sessions, not just their first prompt, on every connected host, and shows the words around the match',
+        'Retrying an SSH host from the task list no longer stops it from reconnecting on the next start',
+      ],
+      ja: [
+        'ホーム画面の検索で、最初のプロンプトだけでなく過去のセッションでのやり取りも、接続中のすべてのホストから見つかります。一致した箇所の前後も表示されます',
+        'タスク一覧から SSH ホストへの接続を再試行しても、次回起動時の自動再接続が解除されなくなりました',
+      ],
+      ko: [
+        '홈 화면 검색이 첫 프롬프트뿐 아니라 지난 세션에서 나눈 대화까지 연결된 모든 호스트에서 찾아 주고, 일치한 부분의 앞뒤 내용을 보여줍니다',
+        '작업 목록에서 SSH 호스트 연결을 다시 시도해도 다음 시작 때의 자동 재연결이 더 이상 해제되지 않습니다',
+      ],
+      'zh-Hant': [
+        '首頁搜尋也會找歷史會話裡說過的話，不只是第一句提問；涵蓋每台已連線的主機，並顯示命中處前後的原文',
+        '在任務列表重試連線 SSH 主機，不會再取消它下次啟動時的自動重連',
+      ],
+    },
+  },
+  {
     version: '0.0.42',
     date: '2026-12-03',
     changes: {
