@@ -20,6 +20,75 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: '0.0.44',
+    date: '2026-12-09',
+    changes: {
+      th: [
+        'ชื่อแท็บและงานถูกเก็บไว้ใน tmux เอง เปลี่ยนชื่อจากเครื่องหรือไคลเอนต์ไหนก็ได้ ทุกเครื่องที่เชื่อมต่อจะเห็นและแก้ชื่อเดียวกัน',
+        'ปักหมุดแท็บได้จากเมนูคลิกขวา แท็บที่ปักหมุดจะอยู่หน้าสุดของแถบ มีไอคอนหมุดและไม่มีปุ่มปิด และเห็นตรงกันทุกไคลเอนต์',
+        'แท็บที่กำลังทำงานจะมีวงแหวนสีเหลืองอำพันหมุนอยู่หน้าชื่อ',
+        'หน้าแรกแสดงส่วน ต้องการความสนใจ และ กำลังทำงาน เฉพาะเมื่อมีรายการ',
+        'เซสชันที่พรอมต์แรกอยู่หลังพรอมต์ระบบยาว ๆ (pi รุ่นใหม่และบางเซสชันของ Codex) กลับมาอยู่ในประวัติและผลการค้นหาแล้ว',
+      ],
+      'zh-Hans': [
+        '标签页和任务的名称保存在 tmux 本身：从任何一台机器或客户端改名，所有连过来的机器看到和修改的都是同一个名字',
+        '在标签页上右键即可固定：固定的标签页排在最前面，带图钉、没有关闭按钮，各客户端看到的都一样',
+        '正在运行的标签页名称前会显示一个转动的琥珀色小圆环',
+        '首页的“需要我处理”和“运行中”只在有内容时才显示',
+        '第一句提问排在很长的系统提示之后的会话（新版 pi 和部分 Codex 会话）重新出现在历史和搜索中',
+      ],
+      vi: [
+        'Tên tab và tác vụ được lưu ngay trong tmux: đổi tên từ máy hay ứng dụng nào thì mọi máy kết nối đến đều thấy và sửa cùng một tên',
+        'Ghim tab từ menu chuột phải: tab đã ghim nằm đầu dải tab, có biểu tượng ghim và không có nút đóng, giống nhau trên mọi ứng dụng',
+        'Tab đang chạy có một vòng màu hổ phách xoay trước tên',
+        'Màn hình chính chỉ hiện mục Cần chú ý và Đang chạy khi có nội dung',
+        'Các phiên có lời nhắc đầu tiên nằm sau một lời nhắc hệ thống dài (pi bản mới và một số phiên Codex) đã trở lại trong lịch sử và kết quả tìm kiếm',
+      ],
+      nl: [
+        'Namen van tabbladen en taken staan in tmux zelf: hernoemd vanaf welke machine of app ook, elke machine die verbindt ziet en wijzigt dezelfde naam',
+        'Zet een tabblad vast via het rechtermuismenu: vastgezette tabbladen staan vooraan, met een punaise en zonder sluitknop, op elke app hetzelfde',
+        'Een bezig tabblad toont een draaiende amberkleurige ring voor de naam',
+        'Heeft aandacht nodig en Bezig verschijnen alleen op het startscherm als er iets in staat',
+        'Sessies waarvan de eerste prompt na een lange systeemprompt staat (nieuwere pi en sommige Codex-sessies) staan weer in de geschiedenis en zoekresultaten',
+      ],
+      pt: [
+        'Os nomes de abas e tarefas ficam no próprio tmux: renomeie de qualquer máquina ou app e toda máquina conectada vê e altera o mesmo nome',
+        'Fixe uma aba pelo menu do botão direito: abas fixadas ficam à frente, com um alfinete e sem botão de fechar, iguais em todos os apps',
+        'Uma aba ocupada mostra um anel âmbar girando antes do nome',
+        'Precisa de atenção e Trabalhando só aparecem na tela inicial quando têm algo',
+        'Sessões cujo primeiro prompt vem depois de um prompt de sistema longo (pi mais recente e algumas sessões do Codex) voltaram ao histórico e à pesquisa',
+      ],
+      en: [
+        'Tab and task names are kept in tmux itself: renamed from any machine or app, every machine that connects shows and edits the same name',
+        'Pin a tab from its right-click menu: pinned tabs lead the strip with a pin and no close button, the same in every app',
+        'A busy tab shows a turning amber ring in front of its name',
+        'Needs attention and Working only appear on the home screen when they have something in them',
+        'Sessions whose first prompt follows a long system prompt (newer pi and some Codex sessions) are back in history and search',
+      ],
+      ja: [
+        'タブとタスクの名前は tmux 自体に保存されます。どのマシンやアプリから名前を変えても、接続しているすべてのマシンで同じ名前を表示・編集できます',
+        '右クリックメニューからタブを固定できます。固定したタブは先頭に並び、ピンが付いて閉じるボタンはなく、どのアプリでも同じように表示されます',
+        '実行中のタブには名前の前に回転するアンバー色のリングが表示されます',
+        'ホーム画面の「私の出番」と「実行中」は、項目があるときだけ表示されます',
+        '最初のプロンプトが長いシステムプロンプトの後にあるセッション（新しい pi と一部の Codex セッション）が履歴と検索に戻りました',
+      ],
+      ko: [
+        '탭과 작업 이름이 tmux 자체에 저장됩니다. 어느 기기나 앱에서 이름을 바꿔도 연결된 모든 기기에서 같은 이름을 보고 수정할 수 있습니다',
+        '마우스 오른쪽 메뉴에서 탭을 고정할 수 있습니다. 고정된 탭은 맨 앞에 핀과 함께 표시되고 닫기 버튼이 없으며, 모든 앱에서 똑같이 보입니다',
+        '실행 중인 탭은 이름 앞에 회전하는 호박색 고리가 표시됩니다',
+        '홈 화면의 내 차례와 실행 중은 항목이 있을 때만 표시됩니다',
+        '첫 프롬프트가 긴 시스템 프롬프트 뒤에 있는 세션(새 pi와 일부 Codex 세션)이 기록과 검색에 다시 나타납니다',
+      ],
+      'zh-Hant': [
+        '分頁和任務的名稱存在 tmux 本身：從任何一台機器或客戶端改名，所有連過來的機器看到和修改的都是同一個名字',
+        '在分頁上按右鍵即可固定：固定的分頁排在最前面，帶圖釘、沒有關閉按鈕，各客戶端看到的都一樣',
+        '執行中的分頁名稱前會顯示一個轉動的琥珀色小圓環',
+        '首頁的「需要我處理」和「執行中」只在有內容時才顯示',
+        '第一句提問排在很長的系統提示之後的會話（新版 pi 和部分 Codex 會話）重新出現在歷史和搜尋中',
+      ],
+    },
+  },
+  {
     version: '0.0.43',
     date: '2026-12-04',
     changes: {
