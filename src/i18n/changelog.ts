@@ -20,6 +20,57 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: '0.0.45',
+    date: '2026-12-18',
+    changes: {
+      th: [
+        'แถบงานด้านซ้ายคงเลย์เอาต์ไว้ เปิด AI Anywhere ใหม่ ใช้ cd ในแท็บ หรือ tmux ไม่ตอบสนองชั่วคราว จะไม่แยกงานที่รวมไว้หรือสลับโฟลเดอร์และลำดับอีกต่อไป',
+        'เปิดบทสนทนา ประวัติ และการค้นหาของแพนบนเครื่องที่เชื่อมต่อผ่าน SSH ได้แล้ว แม้ node จะอยู่ใน PATH ผ่าน nvm, fnm หรือ volta เท่านั้น',
+        'แพนบนเครื่องระยะไกลที่ติดตั้งเฉพาะเครื่องมือกู้คืน tmux จะเชื่อมกับเซสชัน AI ของตัวเองแล้ว',
+      ],
+      'zh-Hans': [
+        '左侧任务栏的布局保持不变：重新打开 AI Anywhere、在标签页里 cd 或 tmux 一时没响应，都不会再拆散合并好的任务、打乱文件夹和顺序',
+        '通过 SSH 连接的机器上，窗格的对话、历史和搜索都能打开了，node 只通过 nvm、fnm 或 volta 加入 PATH 也可以',
+        '只装了 tmux 恢复工具的远程机器，窗格也能关联到对应的 AI 会话',
+      ],
+      vi: [
+        'Bố cục thanh tác vụ được giữ nguyên: mở lại AI Anywhere, cd trong một tab hay tmux tạm thời không phản hồi không còn tách các tác vụ đã gộp hay xáo trộn thư mục và thứ tự',
+        'Hội thoại, lịch sử và tìm kiếm mở được cho các pane trên máy kết nối qua SSH, kể cả khi node chỉ có trong PATH qua nvm, fnm hoặc volta',
+        'Pane trên máy từ xa chỉ cài công cụ khôi phục tmux giờ cũng được liên kết với phiên AI của nó',
+      ],
+      nl: [
+        'De takenbalk behoudt zijn indeling: AI Anywhere opnieuw openen, een cd in een tabblad of een tmux die even niet antwoordt splitst samengevoegde taken niet meer en gooit mappen en volgorde niet meer door elkaar',
+        'Gesprekken, geschiedenis en zoeken openen voor panelen op machines die je via SSH bereikt, ook als node alleen via nvm, fnm of volta op het PATH staat',
+        'Panelen op een externe machine met alleen de tmux-hersteltools worden nu aan hun AI-sessie gekoppeld',
+      ],
+      pt: [
+        'A barra de tarefas mantém o layout: reabrir o AI Anywhere, um cd numa aba ou o tmux sem responder por um momento não separam mais tarefas mescladas nem embaralham pastas e ordem',
+        'Conversas, histórico e pesquisa abrem para painéis em máquinas acessadas por SSH, também quando o node só está no PATH via nvm, fnm ou volta',
+        'Painéis numa máquina remota com apenas as ferramentas de recuperação do tmux agora são vinculados às suas sessões de IA',
+      ],
+      en: [
+        'The task rail keeps its layout: reopening AI Anywhere, a cd in a tab or tmux briefly not answering no longer splits merged tasks or reshuffles folders and order',
+        'Conversations, history and search open for panes on machines reached over SSH, also when node is only on PATH through nvm, fnm or volta',
+        'Panes on a remote machine with only the tmux recovery tools installed are now linked to their AI sessions',
+      ],
+      ja: [
+        'タスクレールのレイアウトが保たれます。AI Anywhere を開き直しても、タブで cd しても、tmux が一時的に応答しなくても、まとめたタスクやフォルダー、並び順が崩れません',
+        'SSH で接続したマシンのペインでも会話・履歴・検索を開けます。node が nvm、fnm、volta 経由でしか PATH にない場合も動作します',
+        'tmux 復元ツールだけを入れたリモートマシンでも、ペインが AI セッションに紐づきます',
+      ],
+      ko: [
+        '작업 레일 배치가 유지됩니다. AI Anywhere를 다시 열거나 탭에서 cd 하거나 tmux가 잠시 응답하지 않아도 합친 작업, 폴더, 순서가 흐트러지지 않습니다',
+        'SSH로 연결한 기기의 창에서도 대화, 기록, 검색을 열 수 있습니다. node가 nvm, fnm, volta를 통해서만 PATH에 있어도 됩니다',
+        'tmux 복구 도구만 설치된 원격 기기에서도 창이 AI 세션에 연결됩니다',
+      ],
+      'zh-Hant': [
+        '左側任務欄的版面保持不變：重新開啟 AI Anywhere、在分頁裡 cd 或 tmux 一時沒回應，都不會再拆散合併好的任務、打亂資料夾和順序',
+        '透過 SSH 連線的機器上，窗格的對話、歷史和搜尋都能開啟了，node 只透過 nvm、fnm 或 volta 加入 PATH 也可以',
+        '只裝了 tmux 復原工具的遠端機器，窗格也能關聯到對應的 AI 會話',
+      ],
+    },
+  },
+  {
     version: '0.0.44',
     date: '2026-12-09',
     changes: {
